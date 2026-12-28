@@ -13,6 +13,7 @@ fits, ask instead of adding a top-level directory.
 | `AGENTS.md`             | Entry point of the agent instructions           |
 | `LICENSE`               | MPL-2.0                                         |
 | `README.md`             | Presentation of the project                     |
+| `rust-toolchain.toml`   | Rust version, installed by rustup               |
 
 ## Rules
 
