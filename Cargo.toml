@@ -1,0 +1,21 @@
+# Copyright (c) 2026 Xavier Beheydt
+# SPDX-License-Identifier: MPL-2.0
+# Doc: https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[package]
+name = "rsdayz-ctl"
+version = "0.1.0"
+edition = "2024"
+description = "DayZ server browser and launcher for Linux, in the terminal"
+license = "MPL-2.0"
+repository = "https://github.com/XavierBeheydt/rsdayz-ctl"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+allow_attributes = "warn"
+allow_attributes_without_reason = "warn"
+expect_used = "warn"
+panic = "warn"
+unwrap_used = "warn"
