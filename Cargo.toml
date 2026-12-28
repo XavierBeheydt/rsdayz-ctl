@@ -19,3 +19,6 @@ allow_attributes_without_reason = "warn"
 expect_used = "warn"
 panic = "warn"
 unwrap_used = "warn"
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
