@@ -1,0 +1,8 @@
+# Copyright (c) 2026 Xavier Beheydt
+# SPDX-License-Identifier: MPL-2.0
+# Doc: https://rust-lang.github.io/rustup/overrides.html#the-toolchain-file
+
+[toolchain]
+channel = "1.101.0"
+profile = "minimal"
+components = ["clippy", "rustfmt"]

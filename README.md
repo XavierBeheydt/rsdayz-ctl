@@ -11,6 +11,16 @@ terminal, written in Rust.
 Find a server with an fzf-like fuzzy search built into the interface, see its
 details, then install its mods and join it through Steam and Proton.
 
+## Development
+
+Install [rustup](https://rustup.rs). It installs the right Rust version on the
+first `cargo` command:
+
+```sh
+cargo run -- --help
+cargo test
+```
+
 ## Origin
 
 rsdayz-ctl is a rewrite of
